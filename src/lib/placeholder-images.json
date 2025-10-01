@@ -1,3 +1,148 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "1",
+      "description": "A quiet beach at sunset",
+      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiZWFjaCUyMHN1bnNldHxlbnwwfHx8fDE3NTkyNjY3NDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beach sunset"
+    },
+    {
+      "id": "2",
+      "description": "City skyline at night",
+      "imageUrl": "https://images.unsplash.com/photo-1531819177115-428566ccfb50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2l0eSUyMG5pZ2h0fGVufDB8fHx8MTc1OTIzNjI4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city night"
+    },
+    {
+      "id": "3",
+      "description": "A dense forest path",
+      "imageUrl": "https://images.unsplash.com/photo-1579551049826-7c13b6bc241c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Zm9yZXN0JTIwcGF0aHxlbnwwfHx8fDE3NTkyNTkzMzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "forest path"
+    },
+    {
+      "id": "4",
+      "description": "Snowy mountain peaks",
+      "imageUrl": "https://images.unsplash.com/photo-1644691338782-72fa80619050?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzbm93eSUyMG1vdW50YWluc3xlbnwwfHx8fDE3NTkzMjExMzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "snowy mountains"
+    },
+    {
+      "id": "5",
+      "description": "Close-up of a colorful flower",
+      "imageUrl": "https://images.unsplash.com/photo-1667295678921-47ba7a75e3e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmbG93ZXIlMjBtYWNyb3xlbnwwfHx8fDE3NTkzMTIyMzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "flower macro"
+    },
+    {
+      "id": "6",
+      "description": "A bustling market scene",
+      "imageUrl": "https://images.unsplash.com/photo-1669824714967-2d61f5cfa36a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYXJrZXQlMjBzdHJlZXR8ZW58MHx8fHwxNzU5MzM0MDM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "market street"
+    },
+    {
+      "id": "7",
+      "description": "A modern architectural building",
+      "imageUrl": "https://images.unsplash.com/photo-1518436127045-3367819540bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb2Rlcm4lMjBhcmNoaXRlY3R1cmV8ZW58MHx8fHwxNzU5MjY0NTU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern architecture"
+    },
+    {
+      "id": "8",
+      "description": "A serene lake surrounded by trees",
+      "imageUrl": "https://images.unsplash.com/photo-1592345570808-747941a3c567?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsYWtlJTIwcmVmbGVjdGlvbnxlbnwwfHx8fDE3NTkyODkwNjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lake reflection"
+    },
+    {
+      "id": "9",
+      "description": "A cat lounging in the sun",
+      "imageUrl": "https://images.unsplash.com/photo-1683311834607-2aee7d440ac9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYXQlMjBzdW5iYXRoaW5nfGVufDB8fHx8MTc1OTM0MDY3MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cat sunbathing"
+    },
+    {
+      "id": "10",
+      "description": "Abstract light trails",
+      "imageUrl": "https://images.unsplash.com/photo-1525453719223-4e781eb83a4c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsaWdodCUyMHRyYWlsc3xlbnwwfHx8fDE3NTkzNDA2NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "light trails"
+    },
+    {
+      "id": "11",
+      "description": "A cup of coffee on a wooden table",
+      "imageUrl": "https://images.unsplash.com/photo-1627817423107-15b8433ce2d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb2ZmZWUlMjBmbGF0bGF5fGVufDB8fHx8MTc1OTM0MDY3MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee flatlay"
+    },
+    {
+      "id": "12",
+      "description": "A vintage car on a city street",
+      "imageUrl": "https://images.unsplash.com/photo-1579211897956-297c1150469a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx2aW50YWdlJTIwY2FyfGVufDB8fHx8MTc1OTI0Nzg5M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vintage car"
+    },
+    {
+      "id": "13",
+      "description": "Hot air balloons in the sky",
+      "imageUrl": "https://images.unsplash.com/photo-1514923995763-768e52f5af87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxob3QlMjBhaXIlMjBiYWxsb29uc3xlbnwwfHx8fDE3NTkzMjAzMjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hot air balloons"
+    },
+    {
+      "id": "14",
+      "description": "A person hiking on a mountain trail",
+      "imageUrl": "https://images.unsplash.com/photo-1574616054483-24b4a33a3bea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb3VudGFpbiUyMGhpa2luZ3xlbnwwfHx8fDE3NTkzMTM3Njl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain hiking"
+    },
+    {
+      "id": "15",
+      "description": "A plate of delicious pasta",
+      "imageUrl": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYXN0YSUyMGRpc2h8ZW58MHx8fHwxNzU5MjY4NzQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pasta dish"
+    },
+    {
+      "id": "16",
+      "description": "A dog playing in a field",
+      "imageUrl": "https://images.unsplash.com/photo-1678298150287-95eb3c005363?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkb2clMjBwbGF5aW5nfGVufDB8fHx8MTc1OTMwOTE2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dog playing"
+    },
+    {
+      "id": "17",
+      "description": "A library with many books",
+      "imageUrl": "https://images.unsplash.com/photo-1602722053020-af31042989d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsaWJyYXJ5JTIwYm9va3N8ZW58MHx8fHwxNzU5MjU0NjQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "library books"
+    },
+    {
+      "id": "18",
+      "description": "A boat on a calm sea",
+      "imageUrl": "https://images.unsplash.com/photo-1683119825786-9c0dcad1c959?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxib2F0JTIwc2VhfGVufDB8fHx8MTc1OTM0MDY3MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "boat sea"
+    },
+    {
+      "id": "19",
+      "description": "A starry night sky",
+      "imageUrl": "https://images.unsplash.com/photo-1527492662722-dbaf97270863?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3RhcnJ5JTIwc2t5fGVufDB8fHx8MTc1OTI3ODA1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "starry sky"
+    },
+    {
+      "id": "20",
+      "description": "A desert landscape with sand dunes",
+      "imageUrl": "https://images.unsplash.com/photo-1511860810434-a92f84c6f01e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkZXNlcnQlMjBkdW5lc3xlbnwwfHx8fDE3NTkyNjY4OTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desert dunes"
+    },
+    {
+      "id": "21",
+      "description": "A tropical beach with palm trees",
+      "imageUrl": "https://images.unsplash.com/photo-1586500036065-bdaeac7a4feb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0cm9waWNhbCUyMGJlYWNofGVufDB8fHx8MTc1OTI5ODE4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tropical beach"
+    },
+    {
+      "id": "22",
+      "description": "A modern city street with traffic",
+      "imageUrl": "https://images.unsplash.com/photo-1621446752073-e48574bc4b22?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaXR5JTIwdHJhZmZpY3xlbnwwfHx8fDE3NTkzNDA2NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city traffic"
+    },
+    {
+      "id": "23",
+      "description": "A green forest in the mist",
+      "imageUrl": "https://images.unsplash.com/photo-1544039161-b0c20826c6f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtaXN0eSUyMGZvcmVzdHxlbnwwfHx8fDE3NTkyNDgxNDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "misty forest"
+    },
+    {
+      "id": "24",
+      "description": "A majestic mountain range",
+      "imageUrl": "https://images.unsplash.com/photo-1615028427098-f2185474eeb3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb3VudGFpbiUyMHJhbmdlfGVufDB8fHx8MTc1OTMyOTA3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain range"
+    }
+  ]
 }
